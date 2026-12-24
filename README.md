@@ -12,7 +12,7 @@
 SpriteCook の記事 [*2D trail render texture: snow, grass, water*](https://www.spritecook.ai/blog/2d-trail-render-texture-snow-grass-water) の手法を、エンジンを使わない素の JavaScript（Canvas 2D + 自前のピクセルバッファ）で再実装しました。
 地形・空・キャラクター・木・動物などの絵もすべてコードで生成しています（画像アセットなし）。
 
-> 📝 技術解説を読み物としてまとめた記事: [article/note-draft.md](article/note-draft.md)（note 掲載用の原稿）
+> 📝 技術解説を読み物としてまとめた記事: [note で読む](https://note.com/atu708/n/n6ff95ea4b0a3)（原稿: [article/note-draft.md](article/note-draft.md)）
 
 ## 操作
 

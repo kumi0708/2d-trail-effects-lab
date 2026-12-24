@@ -12,7 +12,7 @@ One small **trail canvas** (an 8-bit grayscale render texture) drives three grou
 This is a plain-JavaScript re-implementation (Canvas 2D plus a hand-written pixel buffer, no engine) of the technique in SpriteCook's article [*2D trail render texture: snow, grass, water*](https://www.spritecook.ai/blog/2d-trail-render-texture-snow-grass-water).
 All art (terrain, sky, character, trees, animals) is generated in code. There are no image assets.
 
-> 📝 A Japanese write-up of the technique as an article: [article/note-draft.md](article/note-draft.md) (manuscript for note)
+> 📝 A Japanese write-up of the technique: [read it on note](https://note.com/atu708/n/n6ff95ea4b0a3) (manuscript: [article/note-draft.md](article/note-draft.md))
 
 ## Controls
 
